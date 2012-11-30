@@ -1,1 +1,1 @@
-Welcome to the fresh wiki!
+[[Directory]] - A collection of fresh lines
