@@ -1,1 +1,1 @@
-[[Directory]] - A collection of fresh lines
+[[Directory]] - a collection of fresh lines
