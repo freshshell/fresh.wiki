@@ -8,4 +8,4 @@
 * `fresh sharat87/zsh-vim-mode zsh-vim-mode.plugin.zsh` — [zsh vim mode, makes zsh vi mode more like vim](https://github.com/sharat87/zsh-vim-mode/blob/master/zsh-vim-mode.plugin.zsh)
 * `fresh robbyrussell/oh-my-zsh lib/edit-command-line.zsh --ref=a38774c` — [edit from the commandline using C-x C-e](https://github.com/robbyrussell/oh-my-zsh/blob/master/lib/edit-command-line.zsh)
 * `fresh robbyrussell/oh-my-zsh plugins/git-flow/git-flow.plugin.zsh --ref=df30eae` — [git flow completions](https://github.com/robbyrussell/oh-my-zsh/blob/master/plugins/git-flow/git-flow.plugin.zsh)
-* `fresh zsh-users/zsh-history-substring-search zsh-history-substring-search.zsh` — [substrig history search](https://github.com/zsh-users/zsh-history-substring-search/blob/master/zsh-history-substring-search.zsh)
+* `fresh zsh-users/zsh-history-substring-search zsh-history-substring-search.zsh` — [substring history search](https://github.com/zsh-users/zsh-history-substring-search/blob/master/zsh-history-substring-search.zsh)
