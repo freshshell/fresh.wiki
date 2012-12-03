@@ -1,3 +1,5 @@
+This page acts as our directory. When you add a fresh line to this list it automatically becomes available to `fresh search` via our [API](https://github.com/freshshell/api). The search API caches for 5 minutes.
+
 * `fresh twe4ked/dotfiles aliases/git.sh` — [miscellaneous git aliases](https://github.com/twe4ked/dotfiles/blob/master/aliases/git.sh)
 * `fresh twe4ked/dotfiles aliases/github.sh` — [github specific aliases](https://github.com/twe4ked/dotfiles/blob/master/aliases/github.sh)
 * `fresh rupa/z z.sh` — [an autojump like tool for zsh](https://github.com/rupa/z/blob/master/z.sh)
