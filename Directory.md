@@ -8,7 +8,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh jasoncodes/dotfiles config/pryrc --file` — [Pry for Ruby and Rails](https://github.com/jasoncodes/dotfiles/blob/master/pryrc)
 * `fresh jasoncodes/dotfiles aliases/ruby.sh` — [bundle exec everything!](http://github.com/jasoncodes/dotfiles/blob/master/aliases/ruby.sh)
 * `fresh jasoncodes/dotfiles aliases/rbenv.sh` — [Install and configure new Ruby versions](http://github.com/jasoncodes/dotfiles/blob/master/aliases/rbenv.sh)
-* `fresh jasoncodes/dotfiles aliases/rails.sh` — [Rails, RSpec, Zeus](http://github.com/jasoncodes/dotfiles/blob/master/aliases/rails.sh)
+* `fresh jasoncodes/dotfiles aliases/rails.sh` — [Ruby on Rails, RSpec, Zeus](http://github.com/jasoncodes/dotfiles/blob/master/aliases/rails.sh)
 
 ## Zsh
 
