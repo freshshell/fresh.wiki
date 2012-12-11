@@ -4,7 +4,7 @@ The basic directory structure created by fresh.
 ~                                         # your home directory
 ├── .freshrc                              # we recommend linking this from your dotfiles repo
 └── .fresh/
-    ├── source/                           # repos are stored in the source/ directory
+    ├── source/                           # remote repos are stored in the source/ directory
     |   └── freshshell
     |   |   └── fresh
     |   └── github_username
