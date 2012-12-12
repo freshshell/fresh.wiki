@@ -10,6 +10,11 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh jasoncodes/dotfiles aliases/rbenv.sh` — [Install and configure new Ruby versions](http://github.com/jasoncodes/dotfiles/blob/master/aliases/rbenv.sh)
 * `fresh jasoncodes/dotfiles aliases/rails.sh` — [Ruby on Rails, RSpec, Zeus](http://github.com/jasoncodes/dotfiles/blob/master/aliases/rails.sh)
 
+## Bash
+
+* `fresh freshshell/fresh contrib/completion/fresh-completion.bash` — 
+[bash completions for fresh](https://github.com/freshshell/fresh/blob/master/contrib/completion/fresh-completion.bash)
+
 ## Zsh
 
 * `fresh rupa/z z.sh` — [an autojump like tool for zsh](https://github.com/rupa/z/blob/master/z.sh)
