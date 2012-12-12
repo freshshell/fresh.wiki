@@ -19,6 +19,8 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh sharat87/zsh-vim-mode zsh-vim-mode.plugin.zsh` — [zsh vim mode, makes zsh vi mode more like vim](https://github.com/sharat87/zsh-vim-mode/blob/master/zsh-vim-mode.plugin.zsh)
 * `fresh robbyrussell/oh-my-zsh lib/edit-command-line.zsh --ref=a38774c` — [edit from the zsh command-line using C-x C-e](https://github.com/robbyrussell/oh-my-zsh/blob/master/lib/edit-command-line.zsh)
 * `fresh zsh-users/zsh-history-substring-search zsh-history-substring-search.zsh` — [zsh substring history search](https://github.com/zsh-users/zsh-history-substring-search/blob/master/zsh-history-substring-search.zsh)
+* `fresh freshshell/fresh contrib/completion/fresh-completion.zsh --file=completion/_fresh` — 
+[zsh completions for fresh](https://github.com/freshshell/fresh/blob/master/contrib/completion/fresh-completion.zsh)
 
 ## Git
 
