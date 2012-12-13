@@ -58,3 +58,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 * `fresh jasoncodes/dotfiles aliases/editor.sh` — [Edit last modified file](http://github.com/jasoncodes/dotfiles/blob/master/aliases/editor.sh)
 * `fresh jasoncodes/dotfiles shell/editor.sh` — [Switch EDITOR and BUNDLER_EDITOR between Vim and MacVim for SSH and tmux](http://github.com/jasoncodes/dotfiles/blob/master/shell/editor.sh)
+
+## Utilities
+
+* `fresh pengwynn/dotfiles bin/gxpr --bin` — [like expr(1), but uses Google's calculator to evaluate <expression>](https://github.com/pengwynn/dotfiles/blob/master/bin/gxpr)
