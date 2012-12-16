@@ -62,3 +62,4 @@ This page acts as our directory. When you add a fresh line to this list it autom
 ## Utilities
 
 * `fresh pengwynn/dotfiles bin/gxpr --bin` — [like expr(1), but uses Google's calculator to evaluate <expression>](https://github.com/pengwynn/dotfiles/blob/master/bin/gxpr)
+* `fresh twe4ked/dotfiles bin/build_status --bin` — [display jenkins build status](https://github.com/twe4ked/dotfiles/blob/master/bin/build_status)
