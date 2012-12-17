@@ -30,7 +30,6 @@ This page acts as our directory. When you add a fresh line to this list it autom
 ## Git
 
 * `fresh twe4ked/dotfiles aliases/git.sh` — [miscellaneous git aliases](https://github.com/twe4ked/dotfiles/blob/master/aliases/git.sh)
-* `fresh twe4ked/dotfiles aliases/github.sh` — [github specific aliases](https://github.com/twe4ked/dotfiles/blob/master/aliases/github.sh)
 * `fresh bobthecow/git-flow-completion git-flow-completion.bash` — [git flow completion (bash)](https://github.com/bobthecow/git-flow-completion/blob/master/git-flow-completion.bash)
 * `fresh bobthecow/git-flow-completion git-flow-completion.zsh` — [git flow completion (zsh)](https://github.com/bobthecow/git-flow-completion/blob/master/git-flow-completion.zsh)
 * `fresh jasoncodes/dotfiles config/gitconfig --file` — [A sane git config](https://github.com/jasoncodes/dotfiles/blob/master/gitconfig)
@@ -63,3 +62,4 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 * `fresh pengwynn/dotfiles bin/gxpr --bin` — [like expr(1), but uses Google's calculator to evaluate <expression>](https://github.com/pengwynn/dotfiles/blob/master/bin/gxpr)
 * `fresh twe4ked/dotfiles bin/build_status --bin` — [display jenkins build status](https://github.com/twe4ked/dotfiles/blob/master/bin/build_status)
+* `fresh twe4ked/dotfiles bin/gh --bin` — [open current github project (or issues/pulls/wiki)](https://github.com/twe4ked/dotfiles/blob/master/bin/gh)
