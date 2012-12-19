@@ -63,3 +63,4 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh pengwynn/dotfiles bin/gxpr --bin` — [like expr(1), but uses Google's calculator to evaluate <expression>](https://github.com/pengwynn/dotfiles/blob/master/bin/gxpr)
 * `fresh twe4ked/dotfiles bin/build_status --bin` — [display jenkins build status](https://github.com/twe4ked/dotfiles/blob/master/bin/build_status)
 * `fresh twe4ked/dotfiles bin/gh --bin` — [open current github project (or issues/pulls/wiki)](https://github.com/twe4ked/dotfiles/blob/master/bin/gh)
+* `fresh defunkt/repl bin/repl --bin` — [an interactive program which tenderly wraps another, non-interactive program](https://github.com/defunkt/repl/blob/master/bin/repl)
