@@ -56,7 +56,6 @@ This page acts as our directory. When you add a fresh line to this list it autom
 ## Editors
 
 * `fresh jasoncodes/dotfiles aliases/editor.sh` — [Edit last modified file](https://github.com/jasoncodes/dotfiles/blob/master/aliases/editor.sh)
-* `fresh jasoncodes/dotfiles shell/editor.sh` — [Switch EDITOR and BUNDLER_EDITOR between Vim and MacVim for SSH and tmux](https://github.com/jasoncodes/dotfiles/blob/master/shell/editor.sh)
 
 ## Utilities
 
