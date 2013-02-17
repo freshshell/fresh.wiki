@@ -64,3 +64,6 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh twe4ked/dotfiles bin/gh --bin` — [open current github project (or issues/pulls/wiki)](https://github.com/twe4ked/dotfiles/blob/master/bin/gh)
 * `fresh defunkt/repl bin/repl --bin` — [an interactive program which tenderly wraps another, non-interactive program](https://github.com/defunkt/repl/blob/master/bin/repl)
 * `fresh twe4ked/dotfiles bin/fetch_keys --bin` — [pulls a users public keys from GitHub](https://github.com/twe4ked/dotfiles/blob/master/bin/fetch_keys)
+* `fresh pengwynn/dotfiles bin/git-ci --bin` — [Display CI status for a GitHub commit](https://github.com/pengwynn/dotfiles/blob/master/bin/git-ci)
+* `fresh pengwynn/dotfiles bin/git-go --bin` — [CLI helper for GitHub.com, inspired by the CommandBar (http://git.io/_OnQ3Q)](https://github.com/pengwynn/dotfiles/blob/master/bin/git-go)
+* `fresh pengwynn/dotfiles bin/termcolors --bin` — [This file echoes a bunch of color codes to the terminal to demonstrate what's available](https://github.com/pengwynn/dotfiles/blob/master/bin/termcolors)
