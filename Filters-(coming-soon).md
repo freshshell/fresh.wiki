@@ -8,14 +8,14 @@ Filters allow you to run specified files through arbitrary commands at build tim
 
 ## ERB
 
-Setting name and email with environment variables in [`notmuch-config.erb`][not_much].
+Setting name and email with environment variables in `gitconfig.erb`.
 
-`fresh config/notmuch-config.erb --file=~/.notmuch-config --filter=erb`
+`fresh config/gitconfig.erb --file=~/.gitconfig --filter=erb`
 
 ```
 [user]
 name=<%= ENV["NAME"] %>
-primary_email=<%= ENV["EMAIL"] %>
+email=<%= ENV["EMAIL"] %>
 ```
 
 ## GnuPG
@@ -23,5 +23,3 @@ primary_email=<%= ENV["EMAIL"] %>
 Decrypting files with GnuPG.
 
 `fresh encrypted_file.asc --filter=gpg`
-
-[not_much]: https://github.com/neersighted/dotfiles/blob/be3237767aaca635d30c15ee24eb956fe4a7c8a2/config/notmuch-config.erb
