@@ -68,3 +68,4 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh pengwynn/dotfiles bin/git-ci --bin` — [Display CI status for a GitHub commit](https://github.com/pengwynn/dotfiles/blob/master/bin/git-ci)
 * `fresh pengwynn/dotfiles bin/git-go --bin` — [CLI helper for GitHub.com, inspired by the CommandBar (http://git.io/_OnQ3Q)](https://github.com/pengwynn/dotfiles/blob/master/bin/git-go)
 * `fresh pengwynn/dotfiles bin/termcolors --bin` — [echoes a bunch of color codes to the terminal to demonstrate what's available](https://github.com/pengwynn/dotfiles/blob/master/bin/termcolors)
+* `fresh jasoncodes/scripts timein --bin` - [quickly find the current time in another zone](https://github.com/jasoncodes/scripts/blob/master/timein)
