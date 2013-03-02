@@ -1,7 +1,3 @@
-**This feature is [currently being worked on](https://github.com/freshshell/fresh/pull/40) and will be available soon.**
-
----
-
 Filters allow you to run specified files through arbitrary commands at build time.
 
 # Examples
