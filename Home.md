@@ -5,3 +5,19 @@
 * [[Loading Zsh Completions]] - suggested way to load completions
 
 You can [search GitHub](https://github.com/search?q=path:freshrc&type=Code) for `freshrc` files in the wild.
+
+## Support?
+
+Need help? First read the README and check out the above wiki pages.
+
+### Twitter
+
+Try contacting [@freshshell][twitter-freshshell], [@twe4ked][twitter-twe4ked], or [@jasoncodes][twitter-jasoncodes] on Twitter.
+
+### IRC
+
+Jump on [`#freshshell`](irc://irc.freenode.net/freshshell) on Freenode.
+
+[twitter-freshshell]: https://twitter.com/freshshell
+[twitter-jasoncodes]: https://twitter.com/jasoncodes
+[twitter-twe4ked]: https://twitter.com/twe4ked
