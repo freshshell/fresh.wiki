@@ -8,7 +8,7 @@ You can [search GitHub](https://github.com/search?q=path:freshrc&type=Code) for 
 
 ## Support?
 
-Need help? First read the README and check out the above wiki pages.
+Need help? First read the [README](readme) and check out the above wiki pages.
 
 ### Twitter
 
@@ -18,6 +18,7 @@ Try contacting [@freshshell][twitter-freshshell], [@twe4ked][twitter-twe4ked], o
 
 Jump on [`#freshshell`](irc://irc.freenode.net/freshshell) on Freenode.
 
+[readme]: https://github.com/freshshell/fresh#readme
 [twitter-freshshell]: https://twitter.com/freshshell
 [twitter-jasoncodes]: https://twitter.com/jasoncodes
 [twitter-twe4ked]: https://twitter.com/twe4ked
