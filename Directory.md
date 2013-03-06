@@ -57,6 +57,10 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 * `fresh jasoncodes/dotfiles aliases/editor.sh` — [Edit last modified file](https://github.com/jasoncodes/dotfiles/blob/master/aliases/editor.sh)
 
+## Vim
+
+* `fresh hackling/dotfiles config/keypad.vim` — [Make keypad work in Vim](https://github.com/hackling/dotfiles/blob/master/config/keypad.vim)
+
 ## Utilities
 
 * `fresh pengwynn/dotfiles bin/gxpr --bin` — [like expr(1), but uses Google's calculator to evaluate <expression>](https://github.com/pengwynn/dotfiles/blob/master/bin/gxpr)
