@@ -34,7 +34,6 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh bobthecow/git-flow-completion git-flow-completion.zsh` — [git flow completion (zsh)](https://github.com/bobthecow/git-flow-completion/blob/master/git-flow-completion.zsh)
 * `fresh jasoncodes/dotfiles config/gitconfig --file` — [A sane git config](https://github.com/jasoncodes/dotfiles/blob/master/config/gitconfig)
 * `fresh jasoncodes/dotfiles aliases/git.sh` — [Git aliases and utility functions](https://github.com/jasoncodes/dotfiles/blob/master/aliases/git.sh)
-* `fresh apenwarr/git-subtree git-subtree.sh --bin=~/bin/git-subtree` - [split/join git repositories in subdirectories of this one (git-submodule alternative)](https://github.com/apenwarr/git-subtree)
 
 ## Ack
 
