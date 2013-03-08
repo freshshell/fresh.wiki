@@ -59,7 +59,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 ## Vim
 
-* `fresh hackling/dotfiles vim/keybindings/keypad.vim --file=~/.vimrc` — [Make keypad work in Vim](https://github.com/hackling/dotfiles/blob/master/vim/keybindings/keypad.vim)
+* `fresh hackling/dotfiles vim/keybindings/numpad.vim --file=~/.vimrc` — [Make numpad work in Vim](https://github.com/hackling/dotfiles/blob/master/vim/keybindings/numpad.vim)
 
 ## Utilities
 
