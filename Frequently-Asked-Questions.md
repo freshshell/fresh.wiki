@@ -1,6 +1,6 @@
 ## Command Not Found
 
-```
+``` sh
 $ fresh
 zsh: command not found: fresh
 
