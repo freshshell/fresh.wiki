@@ -12,8 +12,14 @@ bash: fresh: command not found
 
 ### Solution
 
-Add `~/bin` to your `$PATH`. Add the following to your `~/.bashrc` or `~/.zshrc`:
+#### Bash
 
 ``` sh
-export PATH="~/bin:$PATH"
+~/bin/fresh freshshell/fresh contrib/source-build.sh --file=~/.bashrc
+```
+
+#### Zsh
+
+``` sh
+~/bin/fresh freshshell/fresh contrib/source-build.sh --file=~/.zshrc
 ```
