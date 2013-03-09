@@ -2,12 +2,12 @@
 
 ``` sh
 $ fresh
-zsh: command not found: fresh
-
+bash: fresh: command not found
 # OR
 
 $ fresh
-bash: fresh: command not found
+zsh: command not found: fresh
+
 ```
 
 ### Solution
@@ -15,11 +15,11 @@ bash: fresh: command not found
 #### Bash
 
 ``` sh
-~/bin/fresh freshshell/fresh contrib/source-build.sh --file=~/.bashrc
+~/bin/fresh freshshell/fresh contrib/source-build.sh --file='~/.bashrc'
 ```
 
 #### Zsh
 
 ``` sh
-~/bin/fresh freshshell/fresh contrib/source-build.sh --file=~/.zshrc
+~/bin/fresh freshshell/fresh contrib/source-build.sh --file='~/.zshrc'
 ```
