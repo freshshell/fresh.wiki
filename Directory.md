@@ -51,6 +51,14 @@ This page acts as our directory. When you add a fresh line to this list it autom
 ## Terminal Multiplexers
 
 * `fresh jasoncodes/dotfiles config/tmux.conf --file` — [tmux like screen with Powerline-ish styling](https://github.com/jasoncodes/dotfiles/blob/master/config/tmux.conf)
+* `fresh foobacca/dotfiles tmux/clipboard --file=~/tmux.conf` - [keybindings to copy to and from X clipboard](https://github.com/foobacca/dotfiles/blob/master/tmux/clipboard) (from http://unix.stackexchange.com/a/16405/668 )
+* `fresh foobacca/dotfiles tmux/ctrl-a --file=~/tmux.conf` - [use Ctrl-A as prefix key instead of Ctrl-B](https://github.com/foobacca/dotfiles/blob/master/tmux/ctrl-a)
+* `fresh foobacca/dotfiles tmux/maximise-pane --file=~/tmux.conf` - [keybindings to break pane out into new window and put it back](https://github.com/foobacca/dotfiles/blob/master/tmux/maximise-pane) (from http://superuser.com/a/357799/1630 )
+* `fresh foobacca/dotfiles tmux/save-buffer-history --file=~/tmux.conf` - [keybinding to save tmux buffer history to file](https://github.com/foobacca/dotfiles/blob/master/tmux/save-buffer-history)
+* `fresh foobacca/dotfiles tmux/statusbar --file=~/tmux.conf` - [use powerline for statusbar](https://github.com/foobacca/dotfiles/blob/master/tmux/statusbar) (see [powerline docs](https://powerline.readthedocs.org/en/latest/overview.html) for details)
+* `fresh foobacca/dotfiles tmux/vi --file=~/tmux.conf` - [use vi keybindings in various places](https://github.com/foobacca/dotfiles/blob/master/tmux/vi)
+* `fresh foobacca/dotfiles tmux/misc-bindings --file=~/tmux.conf` - [Miscellaneous key bindings](https://github.com/foobacca/dotfiles/blob/master/tmux/misc-bindings)
+* `fresh foobacca/dotfiles tmux/misc-settings --file=~/tmux.conf` - [Miscellaneous tmux settings](https://github.com/foobacca/dotfiles/blob/master/tmux/misc-settings)
 * `fresh jasoncodes/dotfiles config/screenrc --file` — [GNU screen](https://github.com/jasoncodes/dotfiles/blob/master/config/screenrc)
 
 ## Editors
