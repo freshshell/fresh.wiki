@@ -14,6 +14,11 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 * `fresh freshshell/fresh contrib/completion/fresh-completion.bash` — 
 [bash completions for fresh](https://github.com/freshshell/fresh/blob/master/contrib/completion/fresh-completion.bash)
+* `fresh foobacca/dotfiles bash/aliases-apt` — [aliases for apt-get/aptitude](https://github.com/foobacca/dotfiles/blob/master/bash/aliases-apt)
+* `fresh foobacca/dotfiles bash/aliases-dir` — [aliases for ls and cd](https://github.com/foobacca/dotfiles/blob/master/bash/aliases-dir)
+* `fresh foobacca/dotfiles bash/completion` — [enable bash completion - but only if not already enabled](https://github.com/foobacca/dotfiles/blob/master/bash/completion) (enabling bash completion more than once adds to bash load time)
+* `fresh foobacca/dotfiles bash/dircolors` — [enable dircolors and use ~/.dircolors if available](https://github.com/foobacca/dotfiles/blob/master/bash/dircolors) (I use this with `fresh seebi/dircolors-solarized dircolors.ansi-universal --file=~/.dircolors`)
+* `fresh foobacca/dotfiles bash/tmux` — [tmux with 256 colors and aliases](https://github.com/foobacca/dotfiles/blob/master/bash/tmux)
 
 ## Zsh
 
