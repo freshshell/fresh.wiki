@@ -75,6 +75,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh twe4ked/dotfiles bin/build_status --bin` — [display jenkins build status](https://github.com/twe4ked/dotfiles/blob/master/bin/build_status)
 * `fresh twe4ked/dotfiles bin/gh --bin` — [open current github project (or issues/pulls/wiki) in a browser](https://github.com/twe4ked/dotfiles/blob/master/bin/gh)
 * `fresh twe4ked/dotfiles bin/git-swap-latest --bin` — [swap the two latest commits on a branch](https://github.com/twe4ked/dotfiles/blob/master/bin/git-swap-latest)
+* `fresh twe4ked/dotfiles bin/heroku-remote-add --bin` — [easily add Heroku remotes](https://github.com/twe4ked/dotfiles/blob/master/bin/heroku-remote-add)
 * `fresh defunkt/repl bin/repl --bin` — [an interactive program which tenderly wraps another, non-interactive program](https://github.com/defunkt/repl/blob/master/bin/repl)
 * `fresh twe4ked/dotfiles bin/add-keys --bin` — [pulls a users public keys from GitHub](https://github.com/twe4ked/dotfiles/blob/master/bin/add-keys)
 * `fresh pengwynn/dotfiles bin/git-ci --bin` — [Display CI status for a GitHub commit](https://github.com/pengwynn/dotfiles/blob/master/bin/git-ci)
