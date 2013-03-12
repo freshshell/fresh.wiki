@@ -34,7 +34,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 ## Git
 
-* `fresh twe4ked/dotfiles aliases/git.sh` — [miscellaneous git aliases](https://github.com/twe4ked/dotfiles/blob/master/aliases/git.sh)
+* `fresh twe4ked/dotfiles shell/aliases/git.sh` — [miscellaneous git aliases](https://github.com/twe4ked/dotfiles/blob/master/shell/aliases/git.sh)
 * `fresh bobthecow/git-flow-completion git-flow-completion.bash` — [git flow completion (bash)](https://github.com/bobthecow/git-flow-completion/blob/master/git-flow-completion.bash)
 * `fresh bobthecow/git-flow-completion git-flow-completion.zsh` — [git flow completion (zsh)](https://github.com/bobthecow/git-flow-completion/blob/master/git-flow-completion.zsh)
 * `fresh jasoncodes/dotfiles config/gitconfig --file` — [A sane git config](https://github.com/jasoncodes/dotfiles/blob/master/config/gitconfig)
