@@ -39,6 +39,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh bobthecow/git-flow-completion git-flow-completion.zsh` — [git flow completion (zsh)](https://github.com/bobthecow/git-flow-completion/blob/master/git-flow-completion.zsh)
 * `fresh jasoncodes/dotfiles config/gitconfig --file` — [A sane git config](https://github.com/jasoncodes/dotfiles/blob/master/config/gitconfig)
 * `fresh jasoncodes/dotfiles shell/aliases/git.sh` — [Git aliases and utility functions](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/git.sh)
+* `fresh pengwynn/dotfiles bin/git-pr --bin` — [Open GitHub pull requests for the current branch](https://github.com/pengwynn/dotfiles/blob/master/bin/git-pr)
 
 ## Ack
 
