@@ -6,9 +6,9 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh jasoncodes/dotfiles config/gemrc --file` — [RubyGems without installing docs](https://github.com/jasoncodes/dotfiles/blob/master/config/gemrc)
 * `fresh jasoncodes/dotfiles config/irbrc --file` — [IRB for Ruby and Rails](https://github.com/jasoncodes/dotfiles/blob/master/config/irbrc)
 * `fresh jasoncodes/dotfiles config/pryrc --file` — [Pry for Ruby and Rails](https://github.com/jasoncodes/dotfiles/blob/master/config/pryrc)
-* `fresh jasoncodes/dotfiles aliases/ruby.sh` — [bundle exec everything!](https://github.com/jasoncodes/dotfiles/blob/master/aliases/ruby.sh)
-* `fresh jasoncodes/dotfiles aliases/rbenv.sh` — [Install and configure new Ruby versions](https://github.com/jasoncodes/dotfiles/blob/master/aliases/rbenv.sh)
-* `fresh jasoncodes/dotfiles aliases/rails.sh` — [Ruby on Rails, RSpec, Zeus](https://github.com/jasoncodes/dotfiles/blob/master/aliases/rails.sh)
+* `fresh jasoncodes/dotfiles shell/aliases/ruby.sh` — [bundle exec everything!](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/ruby.sh)
+* `fresh jasoncodes/dotfiles shell/aliases/rbenv.sh` — [Install and configure new Ruby versions](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/rbenv.sh)
+* `fresh jasoncodes/dotfiles shell/aliases/rails.sh` — [Ruby on Rails, RSpec, Zeus](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/rails.sh)
 
 ## Bash
 
@@ -38,7 +38,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh bobthecow/git-flow-completion git-flow-completion.bash` — [git flow completion (bash)](https://github.com/bobthecow/git-flow-completion/blob/master/git-flow-completion.bash)
 * `fresh bobthecow/git-flow-completion git-flow-completion.zsh` — [git flow completion (zsh)](https://github.com/bobthecow/git-flow-completion/blob/master/git-flow-completion.zsh)
 * `fresh jasoncodes/dotfiles config/gitconfig --file` — [A sane git config](https://github.com/jasoncodes/dotfiles/blob/master/config/gitconfig)
-* `fresh jasoncodes/dotfiles aliases/git.sh` — [Git aliases and utility functions](https://github.com/jasoncodes/dotfiles/blob/master/aliases/git.sh)
+* `fresh jasoncodes/dotfiles shell/aliases/git.sh` — [Git aliases and utility functions](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/git.sh)
 
 ## Ack
 
@@ -68,7 +68,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 ## Editors
 
-* `fresh jasoncodes/dotfiles aliases/editor.sh` — [Edit last modified file](https://github.com/jasoncodes/dotfiles/blob/master/aliases/editor.sh)
+* `fresh jasoncodes/dotfiles shell/aliases/editor.sh` — [Edit last modified file](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/editor.sh)
 
 ## Vim
 
