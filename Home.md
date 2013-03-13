@@ -4,6 +4,7 @@
 * [[Filters]] - run specified files through arbitrary commands at build time
 * [[Loading Zsh Completions]] - suggested way to load completions
 * [[Frequently Asked Questions]] - …and solutions
+* [[Installing Your Dotfiles]] - how fresh can clone your dotfiles
 
 You can [search GitHub](https://github.com/search?q=path:freshrc&type=Code) for `freshrc` files in the wild.
 
