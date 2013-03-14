@@ -1,6 +1,6 @@
-fresh will detect bin files that start with `fresh-`.
+fresh will detect bin files that start with `fresh-` in your `$PATH`.
 
-For example running `fresh open` is equivalent to running `fresh-open` if it's in your `$PATH`.
+For example running `fresh open` is equivalent to running `fresh-open`.
 
 ```
 $ fresh-open
