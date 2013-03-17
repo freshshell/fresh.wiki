@@ -2,7 +2,7 @@ If you have a section of your freshrc file where multiple lines need the same op
 
 ``` sh
 # ~/.freshrc
-fresh-options --file=~/.zshrc
+fresh-options --file=~/.zshrc --marker
   fresh rupa/z z.sh
   fresh sharat87/zsh-vim-mode zsh-vim-mode.plugin.zsh
   fresh robbyrussell/oh-my-zsh lib/edit-command-line.zsh --ref=a38774c
