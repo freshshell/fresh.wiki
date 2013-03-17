@@ -1,4 +1,4 @@
-*Coming soon*
+**Coming soon**
 
 Currently being worked on [here](https://github.com/freshshell/fresh/pull/53).
 
