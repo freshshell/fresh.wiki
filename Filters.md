@@ -27,9 +27,9 @@ Decrypting files with GnuPG.
 fresh encrypted_file.asc --filter=gpg
 ```
 
-## Lines of files
+## Using `sed` to source part of a file
 
-You can use `sed` to grab parts of a file. Here is an example of getting [`rbenv` initialization lines](https://github.com/jasoncodes/dotfiles/blob/master/shell/profile#L224-L227). We've also locked the file to a certain git ref in case the line numbers change.
+You can use `sed` to grab parts of a file. Here is an example of getting [`rbenv` initialization lines](https://github.com/jasoncodes/dotfiles/blob/452fb01/shell/profile#L224-L227). We've also locked the file to a certain git ref in case the line numbers change.
 
 ``` sh
 # ~/.freshrc
