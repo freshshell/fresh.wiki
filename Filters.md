@@ -20,7 +20,9 @@ email=<%= ENV["EMAIL"] %>
 
 Decrypting files with GnuPG.
 
-`fresh encrypted_file.asc --filter=gpg`
+``` sh
+fresh encrypted_file.asc --filter=gpg
+```
 
 ## Lines of files
 
