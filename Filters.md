@@ -6,7 +6,9 @@ Filters allow you to run specified files through arbitrary commands at build tim
 
 Setting name and email with environment variables in `gitconfig.erb`.
 
-`fresh config/gitconfig.erb --file=~/.gitconfig --filter=erb`
+``` sh
+fresh config/gitconfig.erb --file=~/.gitconfig --filter=erb
+```
 
 ```
 [user]
