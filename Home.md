@@ -2,6 +2,7 @@
 * [[Customising Fresh]] - fresh environment variables
 * [[Directory Structure]] - basic directory structure created by fresh
 * [[Filters]] - run specified files through arbitrary commands at build time
+* [[Fresh Option Blocks]] - organising your `freshrc` with `fresh-options`
 * [[Loading Zsh Completions]] - suggested way to load completions
 * [[Frequently Asked Questions]] - …and solutions
 * [[Installing Your Dotfiles]] - how fresh can clone your dotfiles
