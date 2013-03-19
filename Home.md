@@ -7,7 +7,7 @@
 * [[Frequently Asked Questions]] - …and solutions
 * [[Installing Your Dotfiles]] - how fresh can clone your dotfiles
 
-You can [search GitHub](https://github.com/search?q=path:freshrc&type=Code) for `freshrc` files in the wild.
+You can [search GitHub] for `freshrc` files in the wild.
 
 ## Support?
 
@@ -24,3 +24,4 @@ Jump on [`#freshshell`](irc://irc.freenode.net/freshshell) on Freenode.
 [twitter-freshshell]: https://twitter.com/freshshell
 [twitter-jasoncodes]: https://twitter.com/jasoncodes
 [twitter-twe4ked]: https://twitter.com/twe4ked
+[search GitHub]: https://github.com/search?q=path:freshrc&type=Code&s=indexed
