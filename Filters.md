@@ -27,6 +27,16 @@ Decrypting files with GnuPG.
 fresh encrypted_file.asc --filter=gpg
 ```
 
+## Replacing content in a sourced file with `sed`
+
+You can use `sed` to apply a regular expression replacement to source file.
+Here’s an example to replace a placeholder username with your actual username:
+
+``` sh
+# ~/.freshrc
+fresh gitconfig --file --filter="sed 's/_USER_/$USER/g'"
+```
+
 ## Sourcing part of a file with `sed`
 
 You can use `sed` to grab parts of a file. Here is an example of getting [`rbenv` initialization lines](https://github.com/jasoncodes/dotfiles/blob/452fb01/shell/profile#L224-L227). We've also locked the file to a certain git ref in case the line numbers change.
