@@ -10,6 +10,10 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh jasoncodes/dotfiles shell/aliases/rbenv.sh` — [Install and configure new Ruby versions](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/rbenv.sh)
 * `fresh jasoncodes/dotfiles shell/aliases/rails.sh` — [Ruby on Rails, RSpec, Zeus](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/rails.sh)
 
+## Shell
+
+* `fresh twe4ked/dotfiles shell/functions/hitch.sh` — [function required for hitch gem](https://github.com/twe4ked/dotfiles/blob/master/shell/functions/hitch.sh)
+
 ## Bash
 
 * `fresh freshshell/fresh contrib/completion/fresh-completion.bash` — 
