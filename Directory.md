@@ -14,6 +14,8 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 * `fresh twe4ked/dotfiles shell/functions/hitch.sh` — [function required for hitch gem](https://github.com/twe4ked/dotfiles/blob/master/shell/functions/hitch.sh)
 
+* `fresh nojhan/liquidprompt liquidprompt` — [A full-featured & carefully designed adaptive prompt for Bash & Zsh](https://github.com/nojhan/liquidprompt/blob/master/liquidprompt)
+
 ## Bash
 
 * `fresh freshshell/fresh contrib/completion/fresh-completion.bash` — 
