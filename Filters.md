@@ -18,22 +18,6 @@ name=<%= ENV["NAME"] %>
 email=<%= ENV["EMAIL"] %>
 ```
 
-## Include/Exclude based on OS/Host
-
-``` sh
-# ~/.freshrc
-if [[ "$(uname)" == "Darwin" ]]; then
-  fresh systems/darwin.sh
-fi
-```
-
-``` sh
-# ~/.freshrc
-if [[ "$(hostname -s)" == "aremotemachine.com" ]]; then
-  fresh systems/remote.sh
-fi
-```
-
 ## GnuPG
 
 Decrypting files with GnuPG.
