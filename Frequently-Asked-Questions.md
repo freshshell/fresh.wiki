@@ -36,18 +36,5 @@ ln -sf ~/.dotfiles/emacs ~/.emacs
 ```
 
 ## Can I conditionally include based on OS or host?
-yep easily! fresh is written in shell-script, so we can add conditionals using shell-script
 
-``` sh
-# ~/.freshrc
-if [[ "$(uname)" == "Darwin" ]]; then
-  fresh systems/darwin.sh
-fi
-```
-
-``` sh
-# ~/.freshrc
-if [[ "$(hostname -s)" == "aremotemachine.com" ]]; then
-  fresh systems/remote.sh
-fi
-```
+Yes. As fresh is written in shell-script, we can add conditionals using shell-script. See [[Scripting your freshrc file]] for details.
