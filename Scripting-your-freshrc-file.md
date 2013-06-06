@@ -1,15 +1,30 @@
 ## Conditionally include files based on operating system or hostname
 
 ``` sh
-# ~/.freshrc
 if [[ "$(uname)" == "Darwin" ]]; then
   fresh systems/darwin.sh
 fi
 ```
 
 ``` sh
-# ~/.freshrc
 if [[ "$(hostname -s)" == "myhost" ]]; then
-  fresh systems/remote.sh
+  fresh systems/myhost.sh
 fi
+```
+
+## Merge in host specific configuration files
+
+``` sh
+fresh-options --file=~/.gitconfig
+  fresh git/gitconfig.$(hostname -s)
+  fresh git/gitconfig
+fresh-options
+```
+
+## Use loops to generate multiple `fresh` lines
+
+``` sh
+for REPO in tpope/vim-{pathogen,liquid,rsi}; do
+  fresh $REPO . --file=~/.vim/bundle/$(basename $REPO)/
+done
 ```
