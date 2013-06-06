@@ -1,4 +1,4 @@
-## Conditionally include files based on operating system or hostname
+## Conditionally include based on operating system or hostname
 
 ``` sh
 if [[ "$(uname)" == "Darwin" ]]; then
@@ -12,7 +12,7 @@ if [[ "$(hostname -s)" == "myhost" ]]; then
 fi
 ```
 
-## Merge in host specific configuration files
+## Merge in host specific configuration
 
 ``` sh
 fresh-options --file=~/.gitconfig
