@@ -1,3 +1,6 @@
+You can use all your usual shell programming constructs in your `.freshrc`
+allowing you to do things like the below.
+
 ## Conditionally include based on operating system or hostname
 
 ``` sh
@@ -13,6 +16,8 @@ fi
 ```
 
 ## Merge in host specific configuration
+
+eg. you might want your git `user.name` and `user.email` to be set differently at work and at home.
 
 ``` sh
 fresh-options --file=~/.gitconfig
