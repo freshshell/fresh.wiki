@@ -1,12 +1,17 @@
+## Getting Started
+
+* [[Frequently Asked Questions]] - …and solutions
+* [[Installing Your Dotfiles]] - how fresh can clone your dotfiles
 * [[Directory]] - a collection of fresh lines
+* [[Directory Structure]] - basic directory structure created by fresh
+
+## More advanced usage
+
 * [[Customising Fresh]] - fresh environment variables
 * [[Scripting your freshrc file]] - harness the power of shell scripting
-* [[Directory Structure]] - basic directory structure created by fresh
 * [[Filters]] - run specified files through arbitrary commands at build time
 * [[Fresh Option Blocks]] - organising your `freshrc` with `fresh-options`
 * [[Loading Zsh Completions]] - suggested way to load completions
-* [[Frequently Asked Questions]] - …and solutions
-* [[Installing Your Dotfiles]] - how fresh can clone your dotfiles
 
 You can [search GitHub] for `freshrc` files in the wild.
 
