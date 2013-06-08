@@ -7,7 +7,7 @@
 
 You can [search GitHub] for `freshrc` files in the wild.
 
-## More advanced usage
+## Advanced Usage
 
 * [[Customising Fresh]] - fresh environment variables
 * [[Scripting your freshrc file]] - harness the power of shell scripting
