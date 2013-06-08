@@ -17,7 +17,7 @@ fi
 
 ## Merge in host specific configuration
 
-eg. you might want your git `user.name` and `user.email` to be set differently at work and at home.
+e.g. You might want your git `user.name` and `user.email` to be set differently at work and at home.
 
 ``` sh
 fresh-options --file=~/.gitconfig
