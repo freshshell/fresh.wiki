@@ -5,6 +5,8 @@
 * [[Directory]] - a collection of fresh lines
 * [[Directory Structure]] - basic directory structure created by fresh
 
+You can [search GitHub] for `freshrc` files in the wild.
+
 ## More advanced usage
 
 * [[Customising Fresh]] - fresh environment variables
@@ -12,8 +14,6 @@
 * [[Filters]] - run specified files through arbitrary commands at build time
 * [[Fresh Option Blocks]] - organising your `freshrc` with `fresh-options`
 * [[Loading Zsh Completions]] - suggested way to load completions
-
-You can [search GitHub] for `freshrc` files in the wild.
 
 ## Support?
 
