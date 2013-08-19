@@ -33,3 +33,11 @@ for REPO in tpope/vim-{pathogen,liquid,rsi}; do
   fresh $REPO . --file=~/.vim/bundle/$(basename $REPO)/
 done
 ```
+
+## Ignoring missing files
+
+You may wish to silently ignore missing files when scripting your freshrc. You can use the `--ignore-missing` to do so.
+
+``` sh
+fresh zsh/$PROFILE --file=~/.zshrc --ignore-missing
+```
