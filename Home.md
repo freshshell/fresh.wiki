@@ -13,6 +13,7 @@ You can [search GitHub] for `freshrc` files in the wild.
 * [[Scripting your freshrc file]] - harness the power of shell scripting
 * [[Filters]] - run specified files through arbitrary commands at build time
 * [[Fresh Option Blocks]] - organising your `freshrc` with `fresh-options`
+* [[Fresh After Build]] - using `fresh_after_build`
 * [[Loading Zsh Completions]] - suggested way to load completions
 
 ## Support?
