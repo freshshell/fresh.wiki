@@ -26,3 +26,19 @@ export FRESH_LOCAL="$HOME/.dotfiles"
 
 The directory to source from when no repo is specified on a `fresh` line.
 This will typically be your own dotfiles repository.
+
+## FRESH\_BIN\_PATH
+
+``` sh
+FRESH_BIN_PATH="$HOME/Applications/bin"
+```
+
+This controls where `--bin` files are located.
+
+## FRESH\_NO\_PATH\_EXPORT
+
+``` sh
+FRESH_NO_PATH_EXPORT=1
+```
+
+By default fresh adds `$FRESH_BIN_PATH` to your `$PATH. This option disables that functionality.
