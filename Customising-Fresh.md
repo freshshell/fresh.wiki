@@ -41,4 +41,4 @@ This controls where `--bin` files are located.
 FRESH_NO_PATH_EXPORT=1
 ```
 
-By default fresh adds `$FRESH_BIN_PATH` to your `$PATH. This option disables that functionality.
+By default fresh adds `$FRESH_BIN_PATH` to your `$PATH`. This option disables that functionality.
