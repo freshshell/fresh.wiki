@@ -84,6 +84,7 @@ This page acts as our directory. When you add a fresh line to this list it autom
 ## Vim
 
 * `fresh hackling/dotfiles vim/keybindings/numpad.vim --file=~/.vimrc` — [Make numpad work in Vim](https://github.com/hackling/dotfiles/blob/master/vim/keybindings/numpad.vim)
+* `fresh henrik/dotfiles vim/plugin/rspec_should_to_expect.vim --file=~/.vimrc` — [Turn RSpec 'should' into the new 'expect' style.](https://github.com/henrik/dotfiles/blob/master/vim/plugin/rspec_should_to_expect.vim)
 
 ## Utilities
 
