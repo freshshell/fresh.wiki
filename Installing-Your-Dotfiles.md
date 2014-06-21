@@ -4,10 +4,10 @@ For example the following lines are used to install entire configurations on cle
 
 ``` sh
 # twe4ked's dotfiles
-FRESH_LOCAL_SOURCE=twe4ked/dotfiles bash -c "`curl -sL get.freshshell.com`"
+FRESH_LOCAL_SOURCE=twe4ked/dotfiles bash <(curl -sL get.freshshell.com)
 
 # jasoncodes' dotfiles
-FRESH_LOCAL_SOURCE=jasoncodes/dotfiles bash -c "`curl -sL get.freshshell.com`"
+FRESH_LOCAL_SOURCE=jasoncodes/dotfiles bash <(curl -sL get.freshshell.com)
 ```
 
 We recommend installing your own dotfiles in this way.
