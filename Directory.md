@@ -7,7 +7,6 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh jasoncodes/dotfiles config/irbrc --file` — [IRB for Ruby and Rails](https://github.com/jasoncodes/dotfiles/blob/master/config/irbrc)
 * `fresh jasoncodes/dotfiles config/pryrc --file` — [Pry for Ruby and Rails](https://github.com/jasoncodes/dotfiles/blob/master/config/pryrc)
 * `fresh jasoncodes/dotfiles shell/aliases/ruby.sh` — [bundle exec everything!](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/ruby.sh)
-* `fresh jasoncodes/dotfiles shell/aliases/rbenv.sh` — [Install and configure new Ruby versions](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/rbenv.sh)
 * `fresh jasoncodes/dotfiles shell/aliases/rails.sh` — [Ruby on Rails, RSpec, Zeus](https://github.com/jasoncodes/dotfiles/blob/master/shell/aliases/rails.sh)
 
 ## Path
