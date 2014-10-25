@@ -31,4 +31,4 @@ Jump on [`#freshshell`](irc://irc.freenode.net/freshshell) on Freenode.
 [twitter-freshshell]: https://twitter.com/freshshell
 [twitter-jasoncodes]: https://twitter.com/jasoncodes
 [twitter-twe4ked]: https://twitter.com/twe4ked
-[search GitHub]: https://github.com/search?o=desc&q=path%3Afreshrc+fresh&s=indexed&type=Code
+[search GitHub]: https://github.com/search?o=desc&q=filename%3Afreshrc+fresh&ref=searchresults&s=indexed&type=Code&utf8=✓
