@@ -16,6 +16,10 @@ You can [search GitHub] for `freshrc` files in the wild.
 * [[Fresh After Build]] - using `fresh_after_build`
 * [[Loading Zsh Completions]] - suggested way to load completions
 
+## Bpkg Support
+
+Fresh shell is [bpkg](https://github.com/bpkg/bpkg) enabled with its `Makefile`. You can simply `[sudo] bpkg install -g freshshell/fresh` to install it. Your system must include the `make` command.
+
 ## Support?
 
 Need help? First read the [README](https://github.com/freshshell/fresh#readme) and check out the above wiki pages.
