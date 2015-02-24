@@ -1,4 +1,4 @@
-This page acts as our directory. When you add a fresh line to this list it automatically becomes available to `fresh search` via our [API](https://github.com/freshshell/api). The search API caches for 5 minutes.
+This page acts as our directory. When you add a fresh line to this list it automatically becomes available to `fresh search` via our [API](https://github.com/freshshell/fresh-api). The search API caches for 5 minutes.
 
 ## Ruby
 
