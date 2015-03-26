@@ -103,3 +103,4 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh git://git.kitenet.net/moreutils vipe --bin` - [insert a text editor into a pipe](http://joeyh.name/code/moreutils/)
 * `fresh holman/spark spark --bin` - [generates sparklines for a set of data](https://github.com/holman/spark)
 * `fresh alrra/dotfiles bin/httpcompression --bin` - [Test if HTTP compression (RFC 2616 + SDCH) is enabled for a given URL](https://github.com/alrra/dotfiles/blob/master/bin/httpcompression)
+* `fresh sivel/speedtest-cli speedtest_cli.py --bin=~/bin/speedtest ` - [Command line interface for testing internet bandwidth using speedtest.net](https://github.com/sivel/speedtest-cli/blob/master/speedtest_cli.py)
