@@ -21,6 +21,9 @@ This page acts as our directory. When you add a fresh line to this list it autom
 * `fresh foobacca/dotfiles shell/aliases-apt` — [aliases for apt-get/aptitude](https://github.com/foobacca/dotfiles/blob/master/shell/aliases-apt)
 * `fresh foobacca/dotfiles shell/aliases-dir` — [aliases for ls and cd](https://github.com/foobacca/dotfiles/blob/master/shell/aliases-dir)
 * `fresh foobacca/dotfiles shell/tmux` — [tmux with 256 colors and aliases](https://github.com/foobacca/dotfiles/blob/master/shell/tmux)
+* `fresh ajsalminen/dotfiles shell/functions/locatefile.sh` — [Use locate to search for filename](https://github.com/ajsalminen/dotfiles/blob/master/shell/functions/locatefile.sh)
+* `fresh ajsalminen/dotfiles shell/functions/locatedir.sh` — [Use locate to search for directory name](https://github.com/ajsalminen/dotfiles/blob/master/shell/functions/locatedir.sh)
+* `fresh foobacca/dotfiles shell/tmux` — [tmux with 256 colors and aliases](https://github.com/foobacca/dotfiles/blob/master/shell/tmux)
 
 ## Bash
 
