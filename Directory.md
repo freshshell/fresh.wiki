@@ -11,8 +11,8 @@ This page acts as our directory. When you add a fresh line to this list it autom
 
 ## Path
 
-* `fresh andschwa/shell .path_edit.sh` - [path_front and path_back functions to cleanly manipulate path]
-(https://github.com/andschwa/shell/blob/master/.path_edit.sh)
+* `fresh andyleejordan/dotfiles-shell .shell/path-edit.sh` - [path_front and path_back functions to cleanly manipulate path]
+(https://github.com/andyleejordan/dotfiles-shell/blob/master/.shell/path-edit.sh)
 
 ## Shell
 
